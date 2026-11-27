@@ -1,0 +1,6 @@
+{
+  "name": "Темна Зона",
+  "description": "Реалістична 3D-гра від першої особи у стилі S.T.A.L.K.E.R. про виживання в Чорнобильській Зоні.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
